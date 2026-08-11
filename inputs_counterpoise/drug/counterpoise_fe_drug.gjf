@@ -1,4 +1,6 @@
-%chk=C:\Users\user\Desktop\gem chitisan fe,cu\counterpoise Fe\counterpoise fe+chitosan.chk
+%chk=/home/ubuntu/gemcitabine-cnt-chitosan/outputs_counterpoise/drug/fe_chitosan.chk
+%mem=56GB
+%nprocshared=16
 # hf/6-31g(d') counterpoise=2
 
 Title Card Required
