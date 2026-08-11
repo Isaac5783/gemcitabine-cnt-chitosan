@@ -1,0 +1,29 @@
+# Gaussian generated files
+*.chk
+*.rwf
+*.int
+*.d2e
+*.skr
+*.scr
+*.tmp
+*.log
+
+# Large/output files
+*.cube
+*.cub
+
+# Backup/editor files
+*~
+*.swp
+*.swo
+.DS_Store
+
+# Python/cache (if analysis scripts are added later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / IDE
+.vscode/
+.idea/
