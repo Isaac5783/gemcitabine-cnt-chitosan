@@ -17,14 +17,23 @@ The project is organized by calculation type. Each calculation has its own input
 ```text
 gemcitabine-cnt-chitosan/
 │
-├── inputs_optimization/
-├── outputs_optimization/
-│
 ├── inputs_counterpoise/
+│   ├── chitosan/
+│   │   ├── counterpoise_cu_chitosan.gjf
+│   │   └── counterpoise_fe_chitosan.gjf
+│   └── drug/
+│       ├── counterpoise_cu_drug.gjf
+│       └── counterpoise_fe_drug.gjf
+│
 ├── outputs_counterpoise/
+│   ├── chitosan/
+│   └── drug/
 │
 ├── inputs_scan/
-├── outputs_scan/
+│   └── ...
 │
-├── README.md
-└── .gitignore
+├── outputs_scan/
+│   └── ...
+│
+├── .gitignore
+└── README.md
